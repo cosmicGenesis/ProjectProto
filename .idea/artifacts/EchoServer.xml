@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="EchoServer">
+    <output-path>$PROJECT_DIR$/out/artifacts/EchoServer</output-path>
+    <root id="archive" name="EchoServer.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/manifests/server/META-INF/MANIFEST.MF" />
+      </element>
+      <element id="module-output" name="ocsf" />
+    </root>
+  </artifact>
+</component>
