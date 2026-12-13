@@ -1,4 +1,3 @@
-package org.openjfx.demo2;// This file contains material supporting section 3.7 of the textbook:
 // "Object Oriented Software Engineering" and is issued under the open-source
 // license found at www.lloseng.com 
 
@@ -8,7 +7,6 @@ import common.ChatIF;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
-import java.util.Scanner;
 
 /**
  * This class constructs the UI for a chat client.  It implements the
